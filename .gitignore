@@ -38,7 +38,12 @@ data/processed/
 
 # Environment & Secrets
 .env
-.env.local
+.env.*
+*.env
+!.env.example
+.venv/
+venv/
+node_modules/
 *.pem
 *.key
 *.crt
