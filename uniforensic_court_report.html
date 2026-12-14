@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>UniForensic v2 — Official Forensic Report - CASE-2026-X99</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 40px; color: #222; background: #fff; }
+        h1 { color: #1a237e; border-bottom: 2px solid #1a237e; padding-bottom: 10px; }
+        h2 { color: #283593; margin-top: 30px; }
+        .header-box { background: #e8eaf6; padding: 20px; border-radius: 8px; margin-bottom: 25px; }
+        .badge { background: #2e7d32; color: #fff; padding: 4px 10px; border-radius: 4px; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 10px; font-size: 0.9em; }
+        th { background: #f5f5f5; text-align: left; }
+        .explanation-box { background: #fff3e0; border-left: 5px solid #ff9800; padding: 15px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>🔍 UniForensic v2 — Digital Forensics Court-Ready Report</h1>
+    
+    <div class="header-box">
+        <p><strong>Case Reference ID:</strong> CASE-2026-X99</p>
+        <p><strong>Investigation Type:</strong> <span class="badge">FINANCIAL FRAUD</span> (Confidence: 94.2%)</p>
+        <p><strong>Report Generated At:</strong> 2026-11-29 10:47:26 UTC</p>
+        <p><strong>Explanation Faithfulness Score:</strong> 77.4%</p>
+        <p><strong>Audit Verification:</strong> Verified: hash chain and Ed25519 signatures are valid.</p>
+        <p><strong>Ed25519 signing key:</strong> ephemeral (verification only; configure UNIFORENSIC_ED25519_PRIVATE_KEY for a persistent identity) — 9Bi07lU2dfz41Fp+kr9FVjXn7hXLYZcSUsN1XjsA8Kk=</p>
+    </div>
+
+    <h2>1. AI Triage & Plain-English Explanation</h2>
+    <div class="explanation-box">
+        <p>Case CASE-2026-X99 was classified as **FINANCIAL FRAUD** with **94.2% confidence**.<br/>The top forensic evidence drivers influencing this AI decision are:<br/>  1. **Network Exfiltration Mb** (value: 0.85, impact score: +0.450)<br/>  2. **Tor Browser Executions** (value: 0.85, impact score: +0.203)<br/>  3. **Threatening Keywords Count** (value: 0.85, impact score: +0.187)<br/><br/>*Privacy Note: Explanation computed using privacy-preserving federated SHAP aggregation.*</p>
+    </div>
+
+    <h2>2. Cross-Device Chronological Timeline</h2>
+    <div style='font-family: Arial, sans-serif; margin: 20px 0;'>
+<h3>Multi-Device Chronological Timeline Swimlanes</h3>
+<div style='border-left: 3px solid #2b5c8f; padding-left: 15px;'>
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #1e88e5;'>
+                <strong>[2026-11-29T08:26:56.671865+00:00]</strong> <span style='color: #1e88e5;'>[ANDROID - CALL_LOG]</span><br/>
+                <small style='color: #555;'>{'number': '+15559876543', 'type': 'INCOMING', 'duration_sec': 142}</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: f33839e7b9ab3215...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #1e88e5;'>
+                <strong>[2026-11-29T08:31:56.671865+00:00]</strong> <span style='color: #1e88e5;'>[ANDROID - SMS]</span><br/>
+                <small style='color: #555;'>{'sender': '+15559876543', 'receiver': '+15550001111', 'body': 'Transfer $5000 to account 9821 immediately for transacti</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 2e660772ea0b2128...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #fb8c00;'>
+                <strong>[2026-11-29T08:34:56.681380+00:00]</strong> <span style='color: #fb8c00;'>[ALEXA_IOT - IOT_EVENT]</span><br/>
+                <small style='color: #555;'>{'smart_device': 'Front Door Smart Lock', 'event_type': 'UNLOCKED_VIA_PIN', 'user_id': 'PIN_USER_3'}</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: fc08d453ac3e985c...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #43a047;'>
+                <strong>[2026-11-29T08:36:56.680380+00:00]</strong> <span style='color: #43a047;'>[WINDOWS - EVENT_LOG]</span><br/>
+                <small style='color: #555;'>{'event_id': 4624, 'log_channel': 'Security', 'user': 'ADMINISTRATOR', 'ip_address': '192.168.1.105', 'description': 'Su</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 99adcd38960ee496...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #43a047;'>
+                <strong>[2026-11-29T08:41:56.680380+00:00]</strong> <span style='color: #43a047;'>[WINDOWS - REGISTRY]</span><br/>
+                <small style='color: #555;'>{'hive': 'SYSTEM', 'key': 'ControlSet001\\Enum\\USBSTOR', 'device_name': 'SanDisk Ultra USB 3.0', 'serial': '4C530001290</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 9a8a21975aa5a04d...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #fb8c00;'>
+                <strong>[2026-11-29T08:46:56.681380+00:00]</strong> <span style='color: #fb8c00;'>[ALEXA_IOT - VOICE_COMMAND]</span><br/>
+                <small style='color: #555;'>{'utterance': 'Alexa, delete my call history and clear reminders.', 'intent': 'DeleteHistoryIntent', 'device_room': 'Liv</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 98899480fb260377...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #1e88e5;'>
+                <strong>[2026-11-29T09:01:56.671865+00:00]</strong> <span style='color: #1e88e5;'>[ANDROID - SMS]</span><br/>
+                <small style='color: #555;'>{'sender': '+15559876543', 'receiver': '+15550001111', 'body': "Don't notify anyone or I will share your personal data o</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 542c1d4b1f8baf1d...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #43a047;'>
+                <strong>[2026-11-29T09:06:56.680380+00:00]</strong> <span style='color: #43a047;'>[WINDOWS - PREFETCH]</span><br/>
+                <small style='color: #555;'>{'executable': 'TOR.EXE', 'run_count': 3, 'last_run_time': '2026-11-29T09:06:56.680380+00:00', 'file_path': 'C:\\Users\\</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: 581b97bcb88ef3b5...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #1e88e5;'>
+                <strong>[2026-11-29T09:16:56.671865+00:00]</strong> <span style='color: #1e88e5;'>[ANDROID - BROWSER_HISTORY]</span><br/>
+                <small style='color: #555;'>{'url': 'https://secure-crypto-tumbler-login.com', 'title': 'Crypto Tumbler Service', 'visit_count': 5}</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: c0315ba9e1d73c9c...</code>
+            </div>
+            
+
+            <div style='margin-bottom: 12px; background: #f8f9fa; padding: 10px; border-radius: 6px; border-left: 5px solid #1e88e5;'>
+                <strong>[2026-11-29T10:46:56.764361+00:00]</strong> <span style='color: #1e88e5;'>[ANDROID - RECOVERED_RECORD]</span> (RECOVERED)<br/>
+                <small style='color: #555;'>{'recovered_text': '# +15559876543Recovered secret transaction note', 'recovery_source': 'SLACK_SPACE', 'raw_length_byte</small><br/>
+                <code style='font-size: 0.8em; color: #888;'>Hash: ad415eb1a443749c...</code>
+            </div>
+            
+</div></div>
+
+    <h2>3. Collected & Recovered Evidence Inventory</h2>
+    <p>Total Evidence Items Evaluated: 10</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Artifact ID</th>
+                <th>Device</th>
+                <th>Type</th>
+                <th>Timestamp</th>
+                <th>Status</th>
+                <th>Confidence</th>
+                <th>Uncertainty</th>
+                <th>Reliability-Adjusted Score</th>
+                <th>SHA-256 Integrity Hash</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><code>8a5ccc5f</code></td><td>ANDROID</td><td>SMS</td><td>2026-11-29 08:31:56.671865+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>2e660772ea0b2128...</code></td></tr>
+<tr><td><code>0a1022a7</code></td><td>ANDROID</td><td>SMS</td><td>2026-11-29 09:01:56.671865+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>542c1d4b1f8baf1d...</code></td></tr>
+<tr><td><code>82e65c21</code></td><td>ANDROID</td><td>CALL_LOG</td><td>2026-11-29 08:26:56.671865+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>f33839e7b9ab3215...</code></td></tr>
+<tr><td><code>9bf5d114</code></td><td>ANDROID</td><td>BROWSER_HISTORY</td><td>2026-11-29 09:16:56.671865+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>c0315ba9e1d73c9c...</code></td></tr>
+<tr><td><code>e2444093</code></td><td>WINDOWS</td><td>EVENT_LOG</td><td>2026-11-29 08:36:56.680380+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>99adcd38960ee496...</code></td></tr>
+<tr><td><code>daaa2986</code></td><td>WINDOWS</td><td>REGISTRY</td><td>2026-11-29 08:41:56.680380+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>9a8a21975aa5a04d...</code></td></tr>
+<tr><td><code>d3bd5fbe</code></td><td>WINDOWS</td><td>PREFETCH</td><td>2026-11-29 09:06:56.680380+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>581b97bcb88ef3b5...</code></td></tr>
+<tr><td><code>ca8aef21</code></td><td>ALEXA_IOT</td><td>VOICE_COMMAND</td><td>2026-11-29 08:46:56.681380+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>98899480fb260377...</code></td></tr>
+<tr><td><code>3ebe7be8</code></td><td>ALEXA_IOT</td><td>IOT_EVENT</td><td>2026-11-29 08:34:56.681380+00:00</td><td>ORIGINAL</td><td>1.000</td><td>N/A</td><td>N/A</td><td><code>fc08d453ac3e985c...</code></td></tr>
+<tr><td><code>667f1999</code></td><td>ANDROID</td><td>RECOVERED_RECORD</td><td>2026-11-29 10:46:56.764361+00:00</td><td>RECOVERED</td><td>0.880</td><td>0.6499230723708769</td><td>0.30806769631362835</td><td><code>ad415eb1a443749c...</code></td></tr>
+        </tbody>
+    </table>
+
+    <h2>4. Hash-Chain Audit Trail (Legal Admissibility Log)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Entry ID</th>
+                <th>Timestamp</th>
+                <th>Action</th>
+                <th>Actor Component</th>
+                <th>Previous Hash Link</th>
+                <th>Signing Key Fingerprint</th>
+                <th>Ed25519 Signature</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><code>7ac68cd3</code></td><td>2026-11-29T10:46:56.661152+00:00</td><td><strong>REPRODUCIBILITY_CONFIGURATION</strong></td><td>PipelineRunner</td><td><code>GENESIS_HA...</code></td><td><code>7cdf8b157c874e90...</code></td><td><code>0cebb8eeefc85a54f0f95e0443a1fc5c2252cbe8fd96c7496317127e3af1f58c0e6e69cb6fd2db563a226c275bb5fdf4db9950b4df5f340db53c43921f964102</code></td></tr>
+<tr><td><code>e767ef13</code></td><td>2026-11-29T10:46:56.681380+00:00</td><td><strong>DATA_ACQUISITION</strong></td><td>Phase1_Connectors</td><td><code>04bd386267...</code></td><td><code>7cdf8b157c874e90...</code></td><td><code>1532737e6081dbcc89d3a07486ae2fed39c0c657974a0d22bcfbd6d2860ee4edd34b6f603e666e596eb6c885540666d400a36259ff8ade139c00c39b748e960c</code></td></tr>
+<tr><td><code>8125bd74</code></td><td>2026-11-29T10:46:57.537883+00:00</td><td><strong>FEDERATED_TRIAGE_TRAINING</strong></td><td>FlowerServer_FedAvg</td><td><code>877db7fd6d...</code></td><td><code>7cdf8b157c874e90...</code></td><td><code>fe8496359a667d99015365879c1c93565d04687939021ba377ca9af99dba8a30805a3346ed6b112346878220f984bd587ed7c5b553017aaf7efcae76fd7f9f06</code></td></tr>
+<tr><td><code>751ad4f0</code></td><td>2026-11-29T10:46:57.537883+00:00</td><td><strong>PRIVACY_LEAKAGE_EVALUATION</strong></td><td>MembershipInferenceEvaluator</td><td><code>864f3bb3b6...</code></td><td><code>7cdf8b157c874e90...</code></td><td><code>3d0ffe7428b48c436dcf720f46baef5730cf80d518d0a069e64fc4dd2ca7d9e3786a3ec31082fd0c2e9ab877c922339f4c115862e912946393c485e2d308f600</code></td></tr>
+<tr><td><code>766c9898</code></td><td>2026-11-29T10:47:26.206953+00:00</td><td><strong>CROSS_DEVICE_CORRELATION</strong></td><td>CrossDeviceLinker_FAISS</td><td><code>97de020a9c...</code></td><td><code>7cdf8b157c874e90...</code></td><td><code>80d3159b87b154831b279bb528dd83d496e03235eadaa419897ca0d473794dd2414cbfe1fb86dae154257ebd080fa00eaa0bcfe31d06e502a89869d81cc47b04</code></td></tr>
+        </tbody>
+    </table>
+
+    
+    <h2>5. Evidence-Grounded Explanation Validation</h2>
+    <p>Attribution method: 32-permutation SHAP approximation</p>
+    <p>Cases: 100 |
+       Precision: 0.96 |
+       Recall: 0.96 |
+       Comprehensiveness: 0.0301 |
+       Sufficiency gap: 0.0007</p>
+
+    
+    <h2>6. Membership-Inference Privacy Evaluation</h2>
+    <p>Attack: correct-label confidence threshold</p>
+    <p>ROC AUC: 0.532 |
+       Maximum attack advantage: 0.1</p>
+    <p>Higher AUC or attack advantage indicates greater membership leakage; this is an empirical synthetic-data check, not a privacy guarantee.</p>
+
+    
+    <h2>7. Reproducibility Manifest</h2>
+    <pre>{
+  &quot;pipeline_version&quot;: &quot;2.0.0&quot;,
+  &quot;random_seed&quot;: 42,
+  &quot;deterministic_torch_algorithms&quot;: true,
+  &quot;runtime_versions&quot;: {
+    &quot;python&quot;: &quot;3.11.9&quot;,
+    &quot;numpy&quot;: &quot;2.3.2&quot;,
+    &quot;torch&quot;: &quot;2.12.0+cpu&quot;
+  },
+  &quot;limitations&quot;: &quot;Records generated with current-time timestamps and random identifiers are not byte-for-byte reproducible; hardware/library differences may also change results.&quot;
+}</pre>
+
+
+    <hr style="margin-top: 40px;"/>
+    <p style="text-align: center; color: #777; font-size: 0.85em;">
+        Generated by UniForensic v2 Engine • End-to-End Auditable Digital Forensics Platform
+    </p>
+</body>
+</html>

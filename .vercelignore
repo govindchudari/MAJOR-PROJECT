@@ -1,0 +1,16 @@
+.venv
+.pytest_cache
+htmlcov
+.coverage
+uniforensic.db
+*.pyc
+__pycache__
+api
+acquisition
+common
+config
+correlation
+triage
+validation
+scripts
+tests

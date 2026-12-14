@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniforensic"
+version = "2.0.0"
+description = "Production-Grade Digital Forensics Platform"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [
+    { name = "UniForensic Core Engineering Team" }
+]
+
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.28.0",
+    "pydantic>=2.6.0",
+    "pydantic-settings>=2.2.0",
+    "sqlalchemy>=2.0.28",
+    "alembic>=1.13.1",
+    "asyncpg>=0.29.0",
+    "psycopg2-binary>=2.9.9",
+    "celery>=5.3.6",
+    "redis>=5.0.3",
+    "minio>=7.2.5",
+    "torch>=2.2.1",
+    "scikit-learn>=1.4.1.post1",
+    "shap>=0.45.0",
+    "flwr>=1.7.0",
+    "sentence-transformers>=2.5.1",
+    "faiss-cpu>=1.8.0",
+    "mlflow>=2.11.1",
+    "python-evtx>=0.7.4",
+    "regipy>=3.0.0",
+    "jinja2>=3.1.3",
+    "weasyprint>=61.1",
+    "cryptography>=42.0.5",
+    "argon2-cffi>=23.1.0",
+    "pyjwt[crypto]>=2.8.0",
+    "python-multipart>=0.0.9",
+    "structlog>=24.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.1.0",
+    "pytest-cov>=4.1.0",
+    "pytest-asyncio>=0.23.5",
+    "hypothesis>=6.99.0",
+    "ruff>=0.3.0",
+    "mypy>=1.9.0",
+    "pre-commit>=3.6.2",
+    "httpx>=0.27.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "N", "UP", "PL", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLR2004"]
+
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra -q --cov=config --cov=common --cov-report=term-missing --cov-report=html"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+asyncio_mode = "auto"
+
+
+[tool.coverage.run]
+source = ["config", "common"]
+omit = ["tests/*", "scripts/*"]
+
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true

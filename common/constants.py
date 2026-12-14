@@ -1,0 +1,40 @@
+"""UniForensic v2 System Constants & Enums."""
+
+from enum import StrEnum
+
+
+class DeviceType(StrEnum):
+    ANDROID = "ANDROID"
+    WINDOWS = "WINDOWS"
+    ALEXA_IOT = "ALEXA_IOT"
+    UNKNOWN = "UNKNOWN"
+
+
+class ArtifactType(StrEnum):
+    SMS = "SMS"
+    CALL_LOG = "CALL_LOG"
+    CONTACT = "CONTACT"
+    BROWSER_HISTORY = "BROWSER_HISTORY"
+    FILE = "FILE"
+    EVENT_LOG = "EVENT_LOG"
+    REGISTRY = "REGISTRY"
+    PREFETCH = "PREFETCH"
+    RECYCLE_BIN = "RECYCLE_BIN"
+    VOICE_COMMAND = "VOICE_COMMAND"
+    IOT_EVENT = "IOT_EVENT"
+    RECOVERED_RECORD = "RECOVERED_RECORD"
+
+
+class CaseType(StrEnum):
+    FRAUD = "FRAUD"
+    HARASSMENT = "HARASSMENT"
+    CYBERCRIME = "CYBERCRIME"
+    FINANCIAL_INSIDER_THREAT = "FINANCIAL_INSIDER_THREAT"
+    RANSOMWARE = "RANSOMWARE"
+    UNKNOWN = "UNKNOWN"
+
+
+class SeverityLevel(StrEnum):
+    HIGH = "HIGH"
+    MEDIUM = "MEDIUM"
+    LOW = "LOW"

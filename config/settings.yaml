@@ -1,0 +1,29 @@
+database:
+  sqlite_path: "uniforensic.db"
+
+acquisition:
+  android:
+    adb_timeout: 30
+  windows:
+    event_log_types: ["Security", "System", "Application"]
+  alexa:
+    event_formats: ["JSON"]
+
+recovery:
+  carving_max_file_size: 10485760 # 10MB
+  ml_confidence_threshold: 0.75
+
+federated:
+  num_clients: 5
+  num_rounds: 5
+  local_epochs: 3
+  batch_size: 16
+  learning_rate: 0.001
+
+correlation:
+  embedding_model: "all-MiniLM-L6-v2"
+  time_window_minutes: 5.0
+  similarity_threshold: 0.70
+
+validation:
+  ground_truth_count: 100

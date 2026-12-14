@@ -1,0 +1,16 @@
+pydantic>=2.0
+sqlalchemy>=2.0
+torch
+scikit-learn
+sentence-transformers
+faiss-cpu
+shap
+flwr
+cryptography>=42.0.5
+streamlit
+plotly
+jinja2
+pytest
+pyyaml
+numpy
+pandas
